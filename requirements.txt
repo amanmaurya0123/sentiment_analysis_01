@@ -1,0 +1,12 @@
+flask
+flask-cors
+pydantic
+pandas
+python-docx
+PyPDF2
+vaderSentiment
+textblob
+pydub
+openpyxl
+faster-whisper
+ctranslate2
